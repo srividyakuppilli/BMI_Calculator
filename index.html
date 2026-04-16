@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>BMI Pro</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <h2>BMI Pro</h2>
+      <button onclick="toggleTheme()">🌙</button>
+    </nav>
+
+    <div class="container">
+      <h1>Smart BMI Calculator</h1>
+
+      <div class="card">
+        <input type="text" id="name" placeholder="Your Name" />
+
+        <select id="gender">
+          <option value="">Gender</option>
+          <option>Male</option>
+          <option>Female</option>
+        </select>
+
+        <input type="number" id="height" placeholder="Height (cm)" />
+        <input type="number" id="weight" placeholder="Weight (kg)" />
+
+        <div class="buttons">
+          <button onclick="calculateBMI()">Calculate</button>
+          <button onclick="clearData()">Clear</button>
+        </div>
+      </div>
+
+      <!-- Gauge -->
+      <div class="gauge-container">
+        <div class="gauge">
+          <div class="gauge-fill" id="gaugeFill"></div>
+          <div class="gauge-cover" id="bmiValue">0</div>
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div id="result"></div>
+
+      <!-- History -->
+      <div class="history">
+        <h3>History</h3>
+        <ul id="historyList"></ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
